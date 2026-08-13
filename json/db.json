@@ -1,0 +1,115 @@
+{
+  "accounts": [
+    {
+      "accountNumber": "6549 3217 8320",
+      "accountHolderName": "Rishivardhan N",
+      "accountType": "Recuring Deposit",
+      "creationDate": "18-09-2024",
+      "address": "56/2, Ambedkar Nagar, Kalappatti, Coimbatore",
+      "contactNumber": "9080198361",
+      "balance": "900000",
+      "status": "Active",
+      "id": "92cb"
+    },
+    {
+      "accountNumber": "1247 8526 9635",
+      "accountHolderName": "Vijay",
+      "accountType": "Savings Account",
+      "creationDate": "1999-02-04",
+      "address": "69/2, Velacheri, Chennai",
+      "contactNumber": "9876543210",
+      "balance": "9000",
+      "status": "Active",
+      "id": "c1f6"
+    },
+    {
+      "accountNumber": "5247 9608 6701",
+      "accountHolderName": "Harish N",
+      "accountType": "Savings Account",
+      "creationDate": "06-06-2018",
+      "address": "36/2, Bharathi Nagar, Vilankurichi, Coimbatore-51",
+      "contactNumber": "1234567890",
+      "balance": "10000",
+      "status": "Inactive",
+      "id": "4f28"
+    },
+    {
+      "accountNumber": "1234 5678 9012",
+      "accountHolderName": "Dinesh N",
+      "accountType": "Fixed Deposit",
+      "creationDate": "15-03-2009",
+      "address": "56/2, Ambedkar Nagar, Kalappatti, Coimbatore",
+      "contactNumber": "9786899790",
+      "balance": "500000",
+      "status": "Inactive",
+      "id": "304e"
+    },
+    {
+      "accountNumber": "9876 5432 1098",
+      "accountHolderName": "Sarath C",
+      "accountType": "Current Account",
+      "creationDate": "15-03-2009",
+      "address": "56/2, Ambedkar Nagar, Kalappatti, Coimbatore",
+      "contactNumber": "9786891230",
+      "balance": "700000",
+      "status": "Inactive",
+      "id": "a26a"
+    },
+    {
+      "accountNumber": "6549 3217 8320",
+      "accountHolderName": "Pradeep M",
+      "accountType": "Recuring Deposit",
+      "creationDate": "18-09-2024",
+      "address": "56/2, Ambedkar Nagar, Kalappatti, Coimbatore",
+      "contactNumber": "9080198361",
+      "balance": "900000",
+      "status": "Inactive",
+      "id": "28a2"
+    },
+    {
+      "accountNumber": "1247 8526 9635",
+      "accountHolderName": "Ajith",
+      "accountType": "Savings Account",
+      "creationDate": "22-06-2009",
+      "address": "56/2, Ambedkar Nagar, Velacherry, Chennai",
+      "contactNumber": "9876543210",
+      "balance": "9000",
+      "status": "Inactive",
+      "id": "1dde"
+    },
+    {
+      "accountNumber": "4358 0719 7812",
+      "accountHolderName": "vibin",
+      "accountType": "savings",
+      "creationDate": "2025-11-05",
+      "address": "59,kovilpalayam,coimbatore.",
+      "contactNumber": "9822003471",
+      "balance": "20000",
+      "status": "inactive",
+      "id": "4921"
+    },
+    {
+      "id": "c989",
+      "accountNumber": "6722 2539 7941 8291 ",
+      "accountHolderName": "Harshavardhan N",
+      "accountType": "savings",
+      "creationDate": "2025-11-05",
+      "address": "69,Poes garden,chennai",
+      "contactNumber": "9023870143",
+      "balance": "10000",
+      "status": "Active"
+    }
+  ],
+  "user": [
+    {
+      "id": "1",
+      "username": "admin",
+      "password": "admin123"
+    },
+    {
+      "id": "2",
+      "username": "harsha",
+      "password": "harsha123"
+    }
+  ]
+}

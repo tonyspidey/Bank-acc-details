@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Log In</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="../css/login.css">
+</head>
+
+<body>
+  <nav class="navbar navbar-expand-lg navbar-dark bg-primary">
+    <div class="container">
+      <a class="navbar-brand" href="index.html">CG-VAK Bank</a>
+
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navMenu">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+
+      <div class="collapse navbar-collapse" id="navMenu">
+        <ul class="navbar-nav ms-auto">
+          <li class="nav-item"><a class=" nav-link" href="about.html">About Us</a></li>
+          <li class="nav-item"><a class=" nav-link" href="contact.html">Contact</a></li>
+          <li class="nav-item"><a class=" nav-link active" href="login.html">log In</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+
+  <div class="container d-flex justify-content-center align-items-center" style="height: 80vh;">
+    <div class="card shadow p-4" style="width: 350px;">
+      <h3 class="text-center">Log In</h3>
+
+      <form>
+        <div class="mb-3">
+          <label class="form-label"> Username</label>
+          <input type="text" id="username" class="form-control" required>
+        </div>
+
+        <div class="mb-3">
+          <label class="form-label">Password</label>
+          <input type="password" id="password" class="form-control" required>
+        </div>
+
+        <button type="button" class="btn btn-primary" onclick="login(event)">Login</button>
+
+      </form>
+    </div>
+  </div>
+
+
+  <footer class="text-light pt-5 pb-4 mt-5">
+    <div class="container">
+      <div class="row">
+
+        <div class="col-lg-4 col-md-6 mb-4">
+          <h4 class="fw-bold">CG-VAK Bank</h4>
+          <p class="small">
+            Delivering secure and fast banking solutions for everyone.
+          </p>
+        </div>
+
+        <div class="col-lg-2 col-md-6 mb-4">
+          <h5 class="fw-semibold">Quick Links</h5>
+          <ul class="list-unstyled small">
+            <li><a href="index.html" class="text-light text-decoration-none">Home</a></li>
+            <li><a href="about.html" class="text-light text-decoration-none">About</a></li>
+            <li><a href="contact.html" class="text-light text-decoration-none">Contact</a></li>
+            <li><a href="login.html" class="text-light text-decoration-none">Login</a></li>
+          </ul>
+        </div>
+
+        <div class="col-lg-3 col-md-6 mb-4">
+          <h5 class="fw-semibold">Contact</h5>
+          <ul class="list-unstyled small">
+            <li>📍 Coimbatore, India</li>
+            <li>☎ +91 98765 43210</li>
+            <li>✉ support@cgvakbank.com</li>
+          </ul>
+        </div>
+
+        <div class="col-lg-3 col-md-6 mb-4">
+          <h5 class="fw-semibold">Follow Us</h5>
+          <div class="d-flex gap-3">
+            <i class="bi bi-facebook fs-4"></i>
+            <i class="bi bi-instagram fs-4"></i>
+            <i class="bi bi-twitter fs-4"></i>
+            <i class="bi bi-linkedin fs-4"></i>
+          </div>
+        </div>
+
+      </div>
+
+      <hr class="border-secondary" />
+
+      <div class="text-center small">
+        © 2025 CG-VAK Bank — All Rights Reserved
+      </div>
+    </div>
+  </footer>
+
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.css">
+
+
+  <script src="../script/login.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/js/bootstrap.bundle.min.js"
+    integrity="sha384-MrcW6ZMFYlzcLA8Nl+NtUVF0sA7MsXsP1UyJoMp4YLEuNSfAP+JcXn/tWtIaxVXM"
+    crossorigin="anonymous"></script>
+</body>
+
+</html>

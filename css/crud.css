@@ -1,0 +1,13 @@
+ .table-responsive {
+     overflow-x: auto;
+ }
+
+
+ @media (max-width: 576px) {
+     .btn-group-custom {
+         display: flex;
+         flex-direction: column;
+         gap: 10px;
+     }
+ }
+

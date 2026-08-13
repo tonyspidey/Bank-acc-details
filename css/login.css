@@ -1,0 +1,13 @@
+footer {
+    background: #0b0f19 ;
+}
+
+footer h5, footer h4 {
+    color: #ffffff;
+    font-weight: 600;
+}
+
+footer a:hover {
+    text-decoration: underline;
+    color: #61a8ff ;
+}
